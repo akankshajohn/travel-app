@@ -301,3 +301,69 @@ header {
     clip: rect(0, 0, 0, 0);
     border: 0;
 }
+
+/* Add to styles.css */
+
+.recommendation-results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Responsive grid */
+    gap: 30px;
+    padding: 100px 50px 50px; /* Space below header */
+    background-color: rgba(0, 0, 0, 0.85); /* Dark background for results */
+    min-height: 100vh;
+}
+
+.result-card {
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent card background */
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    text-align: center;
+}
+
+/* --- Task 8: Recommendation Results Display --- */
+
+/* This container will hold the recommendation cards and sit next to the main hero text */
+.recommendation-results {
+    position: absolute; /* Allows it to float over the background */
+    top: 15%; /* Start below the navbar */
+    right: 5%; /* Positioned on the right side */
+    width: 350px; /* Fixed width for the sidebar look */
+    max-height: 80vh; /* Limits the height to the viewport */
+    
+    background-color: rgba(0, 0, 0, 0.85); /* Semi-transparent dark background */
+    border-radius: 8px;
+    padding: 15px;
+    
+    overflow-y: auto; /* IMPORTANT: Makes the results scrollable */
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
+    z-index: 50; /* Ensures it is above the background image */
+}
+
+/* Styling for individual cards inside the results container */
+.result-card {
+    background-color: rgba(255, 255, 255, 0.1); 
+    padding: 15px;
+    margin-bottom: 15px; /* Space between cards */
+    border-radius: 6px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    text-align: left; /* Text alignment inside the card */
+}
+
+.result-card img {
+    width: 100%;
+    height: 180px; /* Fixed height for image consistency */
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.result-card h3 {
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #FF0000;
+}
+
+.result-card p {
+    font-size: 0.9em;
+    color: white;
+}
