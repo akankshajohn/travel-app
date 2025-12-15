@@ -1,0 +1,303 @@
+/* styles.css */
+
+/* ------------------- Global Reset & Styling ------------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif; 
+}
+
+/* ------------------- Task 2: Navbar Styling (Complete) ------------------- */
+header {
+    width: 100%;
+    position: fixed; /* Keep navbar visible at the top */
+    top: 0;
+    left: 0;
+    z-index: 100;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between; /* Spreads content: logo left, search right */
+    align-items: center;
+    padding: 15px 40px; 
+    background-color: rgba(0, 0, 0, 0.7); /* Slightly transparent dark background */
+    color: white;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    font-size: 1.6em;
+    font-weight: 700;
+    margin-right: 50px; 
+}
+
+.logo img {
+    height: 30px; /* Adjust size for the placeholder logo */
+    margin-right: 10px;
+}
+
+/* Navigation Links Container (Center Alignment) */
+.nav-links {
+    list-style: none;
+    display: flex;
+    flex-grow: 1; /* Allows the links to take up available center space */
+    justify-content: center; /* Centers the links within their container */
+}
+
+.nav-links li {
+    margin: 0 25px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    padding: 5px 10px;
+    transition: color 0.3s;
+}
+
+.nav-links a:hover {
+    color: #FF0000; /* Red highlight on hover */
+}
+
+/* Search Controls */
+.search-container {
+    display: flex;
+    align-items: center;
+    gap: 10px; /* Space between input and buttons */
+}
+
+.search-container input {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 20px; 
+    background-color: rgba(255, 255, 255, 0.9);
+}
+
+.search-container button {
+    padding: 8px 15px;
+    border: none;
+    border-radius: 20px;
+    background-color: #FF0000; /* Red color for buttons */
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-container button:hover {
+    background-color: #CC0000;
+}
+
+
+/* ------------------- Task 3: Home Page Styling (Hero Section) ------------------- */
+
+.home-page-hero {
+    /* Placeholder Image URL: Replace with your actual image file or URL */
+    background-image: url('https://picsum.photos/1920/1080?grayscale&query=city+skyline'); 
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh; 
+    position: relative;
+    box-shadow: inset 0 0 0 1000px rgba(0, 0, 0, 0.45); 
+    padding-top: 70px; 
+}
+
+.hero-content {
+    position: absolute;
+    top: 55%; 
+    left: 10%; 
+    transform: translateY(-50%);
+    color: white;
+    max-width: 600px;
+    padding: 20px;
+}
+
+.hero-title {
+    font-family: Georgia, serif; 
+    font-size: 6em; 
+    font-weight: 900;
+    line-height: 1.0; 
+    margin-bottom: 25px;
+    border: 5px solid #FF0000; 
+    padding: 15px;
+    display: inline-block; 
+    text-transform: uppercase;
+}
+
+.hero-description {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 50px; /* Increased space below text */
+    border: 2px solid #FF0000; 
+    padding: 15px;
+}
+
+/* BOOK NOW Button Style (Using Option 1: Solid Red Fill for high visibility) */
+.book-now-btn {
+    padding: 18px 40px;
+    font-size: 1.2em;
+    font-weight: bold;
+    background-color: #FF0000;
+}
+/* --- Task 4: About Us Specific Styles --- */
+
+/* Give the About Us content container a specific style, 
+   making it look more like a dark, centered box on the hero background */
+   .about-content {
+    background-color: rgba(0, 0, 0, 0.7); /* Dark background for readability */
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 800px; /* Make the box wider than the home page text */
+    left: 50%; /* Center horizontally */
+    transform: translate(-50%, -50%); /* Center the element using its own dimensions */
+}
+
+.about-title {
+    font-size: 3em;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 20px;
+    /* Red underline/border to match the screenshot style */
+    border-bottom: 5px solid #FF0000;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.company-info {
+    font-size: 1.1em;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.team-heading {
+    font-size: 2em;
+    color: #FF0000;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+.team-member-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.team-member {
+    flex: 1;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.team-member h3 {
+    color: #FF0000;
+    margin-bottom: 5px;
+}
+
+.team-member p {
+    font-size: 0.9em;
+    line-height: 1.4;
+}
+/* --- Task 5: Contact Us Specific Styles --- */
+
+/* Style for the Contact Us content box */
+.contact-content {
+    background-color: rgba(0, 0, 0, 0.7); /* Dark background for readability */
+    border-radius: 10px;
+    padding: 30px;
+    max-width: 500px; /* Smaller box focused on the form */
+    
+    /* Centering the box */
+    left: 50%; 
+    top: 55%;
+    transform: translate(-50%, -50%); 
+    
+    text-align: center; /* Center the header text */
+}
+
+.contact-title {
+    font-size: 3.5em;
+    font-weight: 900;
+    color: white;
+    margin-bottom: 10px;
+    /* Red border/line for emphasis */
+    border-bottom: 5px solid #FF0000;
+    padding-bottom: 5px;
+    display: inline-block;
+}
+
+.contact-subtitle {
+    font-size: 1.2em;
+    color: #FF0000;
+    margin-bottom: 30px;
+}
+
+/* Form Styling */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px; /* Space between form fields */
+}
+
+.form-group {
+    width: 100%;
+}
+
+/* Style for all input fields and textarea */
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background-color: rgba(255, 255, 255, 0.1); /* Slightly transparent white fill */
+    color: white;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+.contact-form textarea {
+    resize: vertical; /* Allow vertical resizing, but not horizontal */
+}
+
+/* Placeholder text color for visibility */
+.contact-form ::placeholder {
+    color: rgba(255, 255, 255, 0.7);
+}
+
+/* Submit Button Style */
+.submit-btn {
+    padding: 15px 0;
+    margin-top: 10px;
+    background-color: #FF0000; /* Red color, similar to BOOK NOW */
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1.1em;
+    font-weight: bold;
+    cursor: pointer;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+    width: 100%; /* Full width submit button */
+}
+
+.submit-btn:hover {
+    background-color: #CC0000;
+}
+
+/* Accessibility: Hide labels visually but keep them for screen readers */
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
